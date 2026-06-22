@@ -1,3 +1,3 @@
 # Nombre-Apellido-Jonnatha-Cordova 
 # Uneti
-# 1era-evaluacion-tema-Ionic
+# 2da-evaluacion-tema-Aplicacion Ionic (Menu_Contactos, Inicio y Información Personal)
